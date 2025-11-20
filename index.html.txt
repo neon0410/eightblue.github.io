@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My First Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- NAVIGATION BAR -->
+<nav>
+    <ul>
+        <li><a href="#" onclick="showPage('home')">Home</a></li>
+        <li><a href="#" onclick="showPage('about')">About</a></li>
+        <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+    </ul>
+</nav>
+
+    <!-- Language Switch -->
+    <div class="language-switch">
+        <button onclick="switchToEnglish()">EN</button>
+        <button onclick="switchToUzbek()">UZ</button>
+    </div>
+
+    <!-- Content -->
+    <h1 id="title">Welcome to my website!</h1>
+    <p id="text">This site is created using HTML, CSS, and JavaScript.</p>
+
+    <button id="btn">Click me!</button>
+
+    <script src="script.js"></script>
+<div id="homePage" class="page">
+    <h1 id="title">Welcome to my website!</h1>
+    <p id="text">This site is created using HTML, CSS, and JavaScript.</p>
+</div>
+
+<div id="aboutPage" class="page" style="display:none;">
+    <h1>About</h1>
+    <p>This website was created by Umarbek as a STEM learning project.</p>
+</div>
+
+<div id="contactPage" class="page" style="display:none;">
+    <h1>Contact</h1>
+    <p>You can contact me at: example@gmail.com</p>
+</div>
+
+</body>
+</html>

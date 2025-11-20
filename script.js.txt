@@ -1,0 +1,31 @@
+// Button click message
+document.getElementById("btn").onclick = function() {
+    alert(activeLang === "en" ? "You clicked the button!" : "Siz tugmani bosdingiz!");
+};
+
+// Default language
+let activeLang = "en";
+
+// English version
+function switchToEnglish() {
+    activeLang = "en";
+    document.getElementById("title").innerHTML = "Welcome to my website!";
+    document.getElementById("text").innerHTML = "This site is created using HTML, CSS, and JavaScript.";
+    document.getElementById("btn").innerHTML = "Click me!";
+}
+
+// Uzbek version
+function switchToUzbek() {
+    activeLang = "uz";
+    document.getElementById("title").innerHTML = "Mening saytimgа xush kelibsiz!";
+    document.getElementById("text").innerHTML = "Bu sayt HTML, CSS va JavaScript yordamida yaratildi.";
+    document.getElementById("btn").innerHTML = "Meni bos!";
+}
+
+function showPage(page) {
+    document.getElementById("homePage").style.display = "none";
+    document.getElementById("aboutPage").style.display = "none";
+    document.getElementById("contactPage").style.display = "none";
+
+    document.getElementById(page + "Page").style.display = "block";
+}
